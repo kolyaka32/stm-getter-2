@@ -13,8 +13,8 @@ build/
 # Old include libraries
 i686-w64-mingw32/
 x86_64-w64-mingw32/
-imgui-1.92.8/
-implot-v1.0/
+src/imgui/
+src/implot/
 
 # New include libraries
 bin/
